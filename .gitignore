@@ -1,0 +1,50 @@
+# ---------------------------------
+# Compiled Object Files
+# ---------------------------------
+*.o
+*.obj
+*.ko
+*.so
+*.dll
+*.dylib
+
+# ---------------------------------
+# Compiled Executables
+# ---------------------------------
+*.exe
+*.out
+*.app
+TicTacToeEngine
+
+# ---------------------------------
+# Build & Debug Directories
+# ---------------------------------
+build/
+bin/
+obj/
+debug/
+release/
+*.log
+core
+
+# ---------------------------------
+# OS Generated Files
+# ---------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# ---------------------------------
+# IDE & Editor Configurations
+# ---------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
